@@ -8,15 +8,25 @@ OUTPUT ON SERIAL MONITOR:  [output of serial monitor](https://ibb.co/qr87Wzr)
 ## IMPLEMENTATION:
 
 1. In this project, a 5V supply is used which is connected to the LCD display and Arduino. 
+
 2.When the circuit is energized, you will be asked to enter 5 digits as password at the initial boot/reset of the device. 
+
 3.The first digits you will enter at installation will be saved as your SET PASSWORD.
+
 The device will go LOCKED after setting PASSWORD. We have to input correct password to Unlocking. 
+
 4.If a user wants to open the security system, first he/she will be asked to enter the password, After entering the password, the Arduino will check whether the password match the password which is stored in the internal RAM is correct or not.
+
 5.A LED is connected to pin no. 13 will remain on for 3 sec, and then it will go to off state.
+
 6.If the pressed password is correct then Arduino will display access granted. It will be turn on the relay or other mechanism.
+
 7.If the password is not correct it will display wrong password. When wrong password is entered more than 3 times, the system will be locked. 
+
 8.To unlock it we then have to reset the system by pressing reset button and after resetting it the program will be re-excited. 
+
 9.The main part of the circuit is Arduino UNO. The power supply section is very important.
+
 10.The project is being tested and is working properly. It is also tested in bread board and is properly working. 
 
 ## CONCLUSION:
