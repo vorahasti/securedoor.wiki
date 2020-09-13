@@ -7,7 +7,7 @@ OUTPUT ON SERIAL MONITOR:  [output of serial monitor](https://ibb.co/qr87Wzr)
 
 ## IMPLEMENTATION:
 
-1. In this project, a 5V supply is used which is connected to the LCD display and Arduino. 
+1.In this project, a 5V supply is used which is connected to the LCD display and Arduino. 
 
 2.When the circuit is energized, you will be asked to enter 5 digits as password at the initial boot/reset of the device. 
 
